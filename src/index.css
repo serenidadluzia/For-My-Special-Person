@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float: float 15s linear infinite;
+  
+  @keyframes float {
+    0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.8;
+    }
+    90% {
+      opacity: 0.8;
+    }
+    100% {
+      transform: translateY(-120vh) rotate(15deg);
+      opacity: 0;
+    }
+  }
+
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+  }
+}
+

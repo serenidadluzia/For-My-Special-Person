@@ -1,0 +1,8 @@
+{
+  "name": "For My Special person",
+  "description": "A customizable digital birthday greeting card with password protection, interactive gift box, and multimedia support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
